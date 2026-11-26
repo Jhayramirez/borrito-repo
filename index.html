@@ -146,6 +146,40 @@
     }
     #status-line.is-ok { color: var(--ok); }
 
+    .qr-box {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.28);
+      border-radius: 16px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 2rem;
+      animation: rise 0.7s ease 0.24s both;
+    }
+    .qr-box img {
+      width: 148px;
+      height: 148px;
+      border-radius: 12px;
+      background: #fff;
+      padding: 8px;
+      flex-shrink: 0;
+    }
+    .qr-box h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 650;
+    }
+    .qr-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+    @media (max-width: 520px) {
+      .qr-box { flex-direction: column; text-align: center; }
+    }
+
     .section-title {
       font-size: 0.78rem;
       letter-spacing: 0.1em;
@@ -220,6 +254,14 @@
       <label>Paste this exact URL in Sileo → Sources → +</label>
       <code id="source-url">https://jhayramirez.github.io/borrito-repo/</code>
       <p class="hint" id="status-line">Safari encodes deep links, so Sileo gets a broken <code>%3A%2F%2F</code> URL. Copy + paste works.</p>
+    </div>
+
+    <div class="qr-box">
+      <img src="icons/repo-qr.png" width="148" height="148" alt="QR code for https://jhayramirez.github.io/borrito-repo/" />
+      <div>
+        <h2>Open on your phone</h2>
+        <p>Scan this QR to open this same page. Then tap <strong>Copy URL only</strong> and paste it in Sileo → Sources → +.</p>
+      </div>
     </div>
 
     <p class="section-title">Packages</p>
