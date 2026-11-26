@@ -31,18 +31,18 @@ MD5sum: 9547ca2af73a12f5c88922a2674ca162
 SHA256: b8df369cef99f86eca9b0f154016eebbbd9a57a9360cddb8657f2a5a270cc901
 
 Package: com.srjahh.sbp
-Name: SBP
+Name: JahhContacts
 Depends: firmware (>=15.0)
-Description: SBP — Snapchat CLEAR + bulk contacts (SBP-tagged). By srjahh.
+Description: JahhContacts — mass add + auto-delete tagged contacts. By srjahh.
 Maintainer: srjahh
 Author: srjahh
 Section: Utilities
 Architecture: iphoneos-arm64
-Version: 0.1.7
-Installed-Size: 1332
+Version: 0.2.0
+Installed-Size: 1300
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.sbp.png
-Filename: debs/com.srjahh.sbp_0.1.7_iphoneos-arm64.deb
-Size: 881912
-MD5sum: 4568d9f3b1579a90b0901bb2341e7750
-SHA256: 29bbc0d093e36d877b283139aec6fd047a90aa7a2c72c8a6e557cd4d6be43bea
+Filename: debs/com.srjahh.sbp_0.2.0_iphoneos-arm64.deb
+Size: 871500
+MD5sum: d614ed18ed40aa01de1a75fa594d8d14
+SHA256: 4d4a9896218b8b51072d80a571a4f7ea072e9178929708ab50791901e69bd75e
 
