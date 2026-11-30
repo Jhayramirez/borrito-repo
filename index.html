@@ -268,12 +268,12 @@
     <div class="packages" id="packages">
       <article class="pkg">
         <h2>Boritos ni Johannes (Rootless)</h2>
-        <p>Doritos CLI panel for Dopamine / rootless <code>/var/jb</code>.</p>
+        <p>Dopamine <code>/var/jb</code>, architecture <code>iphoneos-arm64</code>. Use this with RootHide Patcher — it remaps <code>/var/jb</code> and stamps arm64e.</p>
         <div class="meta" data-pkg="com.srjahh.doritopad">Loading version…</div>
       </article>
       <article class="pkg">
         <h2>Boritos ni Johannes (Roothide)</h2>
-        <p>Native jbroot layout. Skip this if you use RootHide Patcher — convert the Rootless package instead.</p>
+        <p>Native RootHide <code>iphoneos-arm64e</code>. Install in Sileo as-is. Do not run Patcher on this one.</p>
         <div class="meta" data-pkg="com.srjahh.doritopad.roothide">Loading version…</div>
       </article>
       <article class="pkg">
@@ -289,7 +289,7 @@
     </div>
 
     <p class="note">
-      Dopamine + RootHide Patcher: install <strong>Boritos ni Johannes (Rootless)</strong>, then convert that .deb in Patcher (it remaps <code>/var/jb</code> and changes arch to arm64e). Do not Patcher-install the Roothide package — that one already uses <code>/Applications</code>, so it tries to write <code>rootfs/Applications</code> and fails read-only. Always paste the plain URL starting with <strong>https://</strong> — never a string that contains <strong>%3A%2F%2F</strong>.
+      Dopamine + RootHide Patcher: get <strong>Boritos ni Johannes (Rootless)</strong> (arm64), convert that .deb in Patcher. Do not Patcher the Roothide package — Patcher maps <code>/Applications</code> onto <code>rootfs</code> and the install fails read-only. Always paste the plain URL starting with <strong>https://</strong> — never a string that contains <strong>%3A%2F%2F</strong>.
     </p>
   </main>
   <script>

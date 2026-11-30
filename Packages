@@ -18,35 +18,35 @@ Package: com.srjahh.doritopad.roothide
 Name: Boritos ni Johannes (Roothide)
 Depends: firmware (>=15.0)
 Conflicts: com.srjahh.doritopad
-Description: Boritos ni Johannes (Roothide) — Doritos CLI panel for RootHide jbroot. By srjahh.
+Description: Boritos ni Johannes (Roothide) — native RootHide arm64e. Install in Sileo as-is. Do not run RootHide Patcher on this package. By srjahh.
 Maintainer: srjahh
 Author: srjahh
 Section: Utilities
-Architecture: iphoneos-arm64
-Version: 1.9.0
+Architecture: iphoneos-arm64e
+Version: 1.9.1
 Installed-Size: 1740
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.doritopad.roothide.png
-Filename: debs/com.srjahh.doritopad.roothide_1.9.0_iphoneos-arm64.deb
-Size: 970526
-MD5sum: 241718fb337d17c2fb23bd58405fdcc8
-SHA256: 2addfb5bc1f4463468aa518f3ac6be4ef6bc5116b7d18a80f515043dfcbab6c2
+Filename: debs/com.srjahh.doritopad.roothide_1.9.1_iphoneos-arm64e.deb
+Size: 971128
+MD5sum: e8c2ea45b893f11492ea1f8041d75939
+SHA256: 8e1fd3c3603b2f8d66c34337bc0a4b0dfbbe79cc02119b1266d6ab4306835bbc
 
 Package: com.srjahh.doritopad
 Name: Boritos ni Johannes (Rootless)
 Depends: firmware (>=15.0)
 Conflicts: com.srjahh.doritopad.roothide
-Description: Boritos ni Johannes (Rootless) — Doritos CLI panel for Dopamine /var/jb. By srjahh.
+Description: Boritos ni Johannes (Rootless) — Dopamine /var/jb. On Dopamine RootHide, convert this arm64 deb with RootHide Patcher (do not convert the Roothide package). By srjahh.
 Maintainer: srjahh
 Author: srjahh
 Section: Utilities
 Architecture: iphoneos-arm64
-Version: 1.9.0
+Version: 1.9.1
 Installed-Size: 1740
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.doritopad.png
-Filename: debs/com.srjahh.doritopad_1.9.0_iphoneos-arm64.deb
-Size: 970986
-MD5sum: a0997f9811378d411338120cd815cb81
-SHA256: d550fb58a90ca3ebecbf8366005401c82278ac19b3172bbaca221d5b7f40fa9c
+Filename: debs/com.srjahh.doritopad_1.9.1_iphoneos-arm64.deb
+Size: 970638
+MD5sum: b1ae4b4ebac7649747ef3856b6b84b89
+SHA256: 91b3de56093096efe5dd6586d6454c2a5dab7bdf9ef4567a16570b8930b02061
 
 Package: com.srjahh.sbp
 Name: JahhContacts
