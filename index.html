@@ -273,7 +273,7 @@
       </article>
       <article class="pkg">
         <h2>Boritos ni Johannes (Roothide)</h2>
-        <p>Same Boritos app, packaged for RootHide jbroot. Install this one on RootHide.</p>
+        <p>Native jbroot layout. Skip this if you use RootHide Patcher — convert the Rootless package instead.</p>
         <div class="meta" data-pkg="com.srjahh.doritopad.roothide">Loading version…</div>
       </article>
       <article class="pkg">
@@ -289,7 +289,7 @@
     </div>
 
     <p class="note">
-      Install only one Boritos package: Rootless for Dopamine, Roothide for RootHide. Always paste the plain URL starting with <strong>https://</strong> — never a string that contains <strong>%3A%2F%2F</strong>.
+      Dopamine + RootHide Patcher: install <strong>Boritos ni Johannes (Rootless)</strong>, then convert that .deb in Patcher (it remaps <code>/var/jb</code> and changes arch to arm64e). Do not Patcher-install the Roothide package — that one already uses <code>/Applications</code>, so it tries to write <code>rootfs/Applications</code> and fails read-only. Always paste the plain URL starting with <strong>https://</strong> — never a string that contains <strong>%3A%2F%2F</strong>.
     </p>
   </main>
   <script>
