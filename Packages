@@ -14,21 +14,39 @@ Size: 3725116
 MD5sum: d1cf11d11d3327c8dfb0fb84a99c4f8d
 SHA256: 936900997167d75ece94ef406ebe4a41521709eddbe390224e1fe6f8acaef131
 
-Package: com.srjahh.doritopad
-Name: Borrito Ni Johannes
+Package: com.srjahh.doritopad.roothide
+Name: Boritos ni Johannes (Roothide)
 Depends: firmware (>=15.0)
-Description: Borrito Ni Johannes — Doritos CLI panel for Appium/WDA. By srjahh.
+Conflicts: com.srjahh.doritopad
+Description: Boritos ni Johannes (Roothide) — Doritos CLI panel for RootHide jbroot. By srjahh.
 Maintainer: srjahh
 Author: srjahh
 Section: Utilities
 Architecture: iphoneos-arm64
-Version: 1.8.13
+Version: 1.9.0
+Installed-Size: 1740
+Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.doritopad.roothide.png
+Filename: debs/com.srjahh.doritopad.roothide_1.9.0_iphoneos-arm64.deb
+Size: 970526
+MD5sum: 241718fb337d17c2fb23bd58405fdcc8
+SHA256: 2addfb5bc1f4463468aa518f3ac6be4ef6bc5116b7d18a80f515043dfcbab6c2
+
+Package: com.srjahh.doritopad
+Name: Boritos ni Johannes (Rootless)
+Depends: firmware (>=15.0)
+Conflicts: com.srjahh.doritopad.roothide
+Description: Boritos ni Johannes (Rootless) — Doritos CLI panel for Dopamine /var/jb. By srjahh.
+Maintainer: srjahh
+Author: srjahh
+Section: Utilities
+Architecture: iphoneos-arm64
+Version: 1.9.0
 Installed-Size: 1740
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.doritopad.png
-Filename: debs/com.srjahh.doritopad_1.8.13_iphoneos-arm64.deb
-Size: 967284
-MD5sum: 9547ca2af73a12f5c88922a2674ca162
-SHA256: b8df369cef99f86eca9b0f154016eebbbd9a57a9360cddb8657f2a5a270cc901
+Filename: debs/com.srjahh.doritopad_1.9.0_iphoneos-arm64.deb
+Size: 970986
+MD5sum: a0997f9811378d411338120cd815cb81
+SHA256: d550fb58a90ca3ebecbf8366005401c82278ac19b3172bbaca221d5b7f40fa9c
 
 Package: com.srjahh.sbp
 Name: JahhContacts
