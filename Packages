@@ -14,6 +14,22 @@ Size: 3725116
 MD5sum: d1cf11d11d3327c8dfb0fb84a99c4f8d
 SHA256: 936900997167d75ece94ef406ebe4a41521709eddbe390224e1fe6f8acaef131
 
+Package: com.srjahh.cranedeckx
+Name: CraneDeck X
+Depends: firmware (>=15.0), ellekit | mobilesubstrate, preferenceloader, com.opa334.crane (>=1.3.5)
+Description: CraneDeck X — linked multi-app Crane containers with App Inclusion. By srjahh.
+Maintainer: srjahh
+Author: srjahh
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 4796
+Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.cranedeckx.png
+Filename: debs/com.srjahh.cranedeckx_1.0.0_iphoneos-arm64.deb
+Size: 3114836
+MD5sum: 8f89cfc76eaaa1a985ee7b76e456f1ae
+SHA256: 498bf97a1ec64a781cbc96399e76dd1791d01f3034e244e15f11be57e347286d
+
 Package: com.srjahh.doritopad.roothide
 Name: Boritos ni Johannes (Roothide)
 Depends: firmware (>=15.0)

@@ -6,10 +6,10 @@ Codename: stable
 Architectures: iphoneos-arm64
 Components: main
 Description: srjahh packages — Borrito + CraneDeck + SBP
-Date: Mon, 30 Nov 2026 13:45:12 +0000
+Date: Wed, 09 Dec 2026 04:25:24 +0000
 MD5Sum:
- 05085cedab9c6447ed2fb4bca3cf6390 2589 Packages
- 0426e9cabb60f54776673de89c1f2af4 995 Packages.gz
+ dba01bbad6401c6711125384ab1aee28 3219 Packages
+ 8015cb8b5bc914012ed0d6ff509ea4b4 1133 Packages.gz
 SHA256:
- fde3b22c465fa75c8eeaa1b29addf4af8190b5faf4d9eb73f063794b2d61a477 2589 Packages
- e8654d22cc63a131628509946eaf74c511c270ea97bd40a52f7718bb1660bb36 995 Packages.gz
+ 07bdd3888687654079f7aa54022b0ef438b39d1ad32ba942fd07a1ade0a1b2e4 3219 Packages
+ cbd09e6e1de118b114b3c913dd5d1a1a258fcf7562facb78f2eee5a7818a7786 1133 Packages.gz
