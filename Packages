@@ -22,13 +22,13 @@ Maintainer: srjahh
 Author: srjahh
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 1.1.6
+Version: 1.1.7
 Installed-Size: 4852
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.cranedeckx.png
-Filename: debs/com.srjahh.cranedeckx_1.1.6_iphoneos-arm64.deb
-Size: 3155230
-MD5sum: eff9691ab026b8da02e53ee31ffee372
-SHA256: 1f98b5c5e2115e104d041197f7705cfd13bb15a5e06ff327ecc4f1030ae36854
+Filename: debs/com.srjahh.cranedeckx_1.1.7_iphoneos-arm64.deb
+Size: 3165036
+MD5sum: f33d085b552df76ae31c01567c62bc08
+SHA256: c8ff762f65cd1ee1828e6e8530df5fabac1d634edca263230a3b00260de7454f
 
 Package: com.srjahh.doritopad.roothide
 Name: Boritos ni Johannes (Roothide)
