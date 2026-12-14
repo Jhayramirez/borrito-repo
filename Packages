@@ -23,7 +23,7 @@ Author: srjahh
 Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.1.9
-Installed-Size: 4852
+Installed-Size: 5112
 Icon: https://jhayramirez.github.io/borrito-repo/icons/com.srjahh.cranedeckx.png
 Filename: debs/com.srjahh.cranedeckx_1.1.9_iphoneos-arm64.deb
 Size: 3176992
@@ -64,6 +64,21 @@ Size: 970638
 MD5sum: b1ae4b4ebac7649747ef3856b6b84b89
 SHA256: 91b3de56093096efe5dd6586d6454c2a5dab7bdf9ef4567a16570b8930b02061
 
+Package: com.srjahh.micopanot
+Name: Mico Panot
+Depends: firmware (>=15.0)
+Description: Mico Panot — quick check: every Doritos container with created/updated time, matched to the Shadowrocket server created closest to it. Copy or select the proxy in one tap. By srjahh.
+Maintainer: srjahh
+Author: srjahh
+Section: Utilities
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 304
+Filename: debs/com.srjahh.micopanot_1.0.0_iphoneos-arm64.deb
+Size: 42218
+MD5sum: 472bbdade4c506f0b90bdbe46bff33fa
+SHA256: a962e3a0bced5d0bc659802cb09c3d4904fe5a7741d93c4e76b2018145a323af
+
 Package: com.srjahh.sbp
 Name: JahhContacts
 Depends: firmware (>=15.0)
@@ -79,3 +94,4 @@ Filename: debs/com.srjahh.sbp_0.3.0_iphoneos-arm64.deb
 Size: 875088
 MD5sum: e0eb96deee91bc12b76fcf587cad03d3
 SHA256: 0feb9696289bb19a97fc5a912590112df65357f06f0be01b98d58514a0384eef
+
